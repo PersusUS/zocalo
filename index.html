@@ -1199,6 +1199,8 @@ body.z-on { background: var(--z-ground); background-image: none; }
 body[data-zt="patio"].z-on, .z-swatch[data-zt="patio"] { --z-ground:#2f7d5b; --z-ink:#fbf6e6; --z-soft:#e0efe2; --z-wall:#fbfaf5; --z-grout:#cfd6c8; --z-panel:#fbf6e6; --z-ptext:#123c2b; --z-psoft:#45604f; --z-btn:#f0b429; --z-btntx:#123c2b; --z-btnedge:#a8780f; --z-bad:#b3241f; --z-good:#1f7a4b; --z-star:#b97a06; }
 body[data-zt="atardecer"].z-on, .z-swatch[data-zt="atardecer"] { --z-ground:#f0876c; --z-ink:#3a0f3d; --z-soft:#521f50; --z-wall:#fffaf3; --z-grout:#e8cfc4; --z-panel:#fff3e8; --z-ptext:#3a0f3d; --z-psoft:#744a70; --z-btn:#6b1f6e; --z-btntx:#fff3e8; --z-btnedge:#41103f; --z-bad:#b3241f; --z-good:#1f7a4b; --z-star:#c07206; }
 body[data-zt="medianoche"].z-on, .z-swatch[data-zt="medianoche"] { --z-ground:#17122b; --z-ink:#efe6ff; --z-soft:#b9aed8; --z-wall:#e9e6f2; --z-grout:#8d86a8; --z-panel:#2a2148; --z-ptext:#efe6ff; --z-psoft:#b9aed8; --z-btn:#5eead4; --z-btntx:#0f2b2a; --z-btnedge:#1f8a7c; --z-bad:#ff7a90; --z-good:#6fe0b0; --z-star:#ffd35c; }
+body[data-zt="doomsday"].z-on, .z-swatch[data-zt="doomsday"] { --z-ground:#13261a; --z-ink:#e6efe4; --z-soft:#a9c2ad; --z-wall:#eef1ec; --z-grout:#8c9a90; --z-panel:#1f3a28; --z-ptext:#e6efe4; --z-psoft:#a9c2ad; --z-btn:#c9d1d9; --z-btntx:#13261a; --z-btnedge:#6f7a85; --z-bad:#ff7a70; --z-good:#6fe0b0; --z-star:#f0b429; }
+.z-promo { display: grid; gap: 8px; justify-items: start; }
 body[data-zt="platino"].z-on, .z-swatch[data-zt="platino"] { --z-ground:#c3cedb; --z-ink:#16233d; --z-soft:#34435f; --z-wall:#ffffff; --z-grout:#97a5b7; --z-panel:#f4f8fc; --z-ptext:#16233d; --z-psoft:#4c5b76; --z-btn:#3a6f96; --z-btntx:#ffffff; --z-btnedge:#1f4866; --z-bad:#b3241f; --z-good:#1f7a4b; --z-star:#2f7fb0; }
 @keyframes z-drop { from { transform: translate(-50%, -80px); } }
 @keyframes z-pop { from { transform: scale(.2) rotate(-14deg); } }
@@ -1344,6 +1346,12 @@ const SETS = {
     gem('M20 6l13 14-13 14L7 20z', 'M20 6l13 14H7z', '#1d4ed8', '#7fa4f5'), gem('M20 6l14 25H6z', 'M20 6L13 31H6z', '#d49a06', '#f7d774'), gem('M12 8h16l6 12-6 12H12L6 20z', 'M12 8h16l6 12H6z', '#0f8a4d', '#6fd9a5'),
     gem('M13 9q7 0 7 7 0-7 7-7 8 0 7 9-2 8-14 16Q8 26 6 18q-1-9 7-9z', 'M13 9q7 0 7 7v5Q10 22 6 18q-1-9 7-9z', '#be123c', '#f58aa3'), gem('M20 5l4 11 11 4-11 4-4 11-4-11-11-4 11-4z', 'M20 5l4 11-4 4-4-4z', '#7e22ce', '#cf9cf2')] }
 };
+SETS.doomsday = { n: 'Doomsday', hex: ['', '#1d4ed8', '#d49a06', '#1f6b3a', '#b3241f', '#7e22ce'], art: ['',
+  wrap('#1d4ed8', '<circle cx="20" cy="20" r="15" fill="#fbfaf5"/><circle cx="20" cy="20" r="11" fill="#b3241f"/><circle cx="20" cy="20" r="7.500" fill="#1d4ed8"/><path d="M20 14l1.800 4.200 4.500.4-3.400 3 1 4.400-3.900-2.300-3.900 2.300 1-4.400-3.400-3 4.500-.4z" fill="#fbfaf5"/>'),
+  wrap('#d49a06', '<rect x="18" y="17" width="4" height="19" rx="1.500" fill="#6b3f12"/><rect x="8" y="6" width="24" height="12" rx="2.500" fill="#8d9aac" stroke="#4c5b76" stroke-width="1.500"/><path d="M22 8l-5 5h4l-3 4 6-6h-4z" fill="#f5e663"/>'),
+  wrap('#1f6b3a', '<path d="M6 38Q4 6 20 4q16 2 14 34z" fill="#2f8a4b"/><path d="M12 13q8-5 16 0v13q-8 9-16 0z" fill="#aeb6bf" stroke="#4c5b76" stroke-width="1.500"/><path d="M14.500 17h4M21.500 17h4" stroke="#14172e" stroke-width="2.500" stroke-linecap="round"/><path d="M17 23v4M20 23v5M23 23v4" stroke="#4c5b76" stroke-width="1.500"/>'),
+  wrap('#b3241f', '<circle cx="20" cy="20" r="14" fill="#f0b429"/><circle cx="20" cy="20" r="11" fill="#14172e"/><circle cx="20" cy="20" r="8" fill="#8fd3f0"/><circle cx="20" cy="20" r="3.500" fill="#fff"/><path d="M20 9v4M20 27v4M9 20h4M27 20h4" stroke="#14172e" stroke-width="2"/>'),
+  wrap('#7e22ce', '<path d="M20 5l12 7v16l-12 7-12-7V12z" fill="#f0b429"/><path d="M20 10l8 4.500v11L20 30l-8-4.500v-11z" fill="#c084fc"/><path d="M20 10l8 4.500L20 19l-8-4.500z" fill="#ead5ff"/>')] };
 const tset = id => SETS[id || save.skin.t] || SETS.triana;
 const tile = (c, id) => '<svg viewBox="0 0 40 40" aria-hidden="true">' + tset(id).art[c] + '</svg>';
 const hex = c => tset().hex[c];
@@ -1357,7 +1365,9 @@ const ALICE = {
   gafas: { n: 'De estreno', bg: '#9adbd0', f: '#14255c', over: '<path d="M17 33h46" stroke="#14172e" stroke-width="4"/><rect x="20" y="31" width="19" height="14" rx="6" fill="#14172e"/><rect x="41" y="31" width="19" height="14" rx="6" fill="#14172e"/><path d="M24 34l6 0M45 34l6 0" stroke="#8fd3f0" stroke-width="3" stroke-linecap="round"/>' },
   obra: { n: 'Jefa de obra', bg: '#ffd9a0', f: '#d9691a', over: helmet('#f5b81c') },
   reina: { n: 'Reina', bg: '#e3c7f0', f: '#7a2d8c', over: crown('#f5c518', '#c62839') },
-  platino: { n: 'Platino', bg: '#dfe6ee', f: '#8d9aac', over: crown('#e8eef5', '#38bdf8') }
+  platino: { n: 'Platino', bg: '#dfe6ee', f: '#8d9aac', over: crown('#e8eef5', '#38bdf8') },
+  armadura: { n: 'Armadura', bg: '#f5c518', f: '#b3241f', over: '<circle cx="40" cy="20" r="8" fill="#14172e"/><circle cx="40" cy="20" r="5.500" fill="#8fd3f0"/><circle cx="40" cy="20" r="2.200" fill="#fff"/>' },
+  capitana: { n: 'Capitana', bg: '#c8d6f5', f: '#1d4ed8', over: '<circle cx="64" cy="14" r="12" fill="#b3241f" stroke="#14172e" stroke-width="1.500"/><circle cx="64" cy="14" r="8.500" fill="#fbfaf5"/><circle cx="64" cy="14" r="5.500" fill="#1d4ed8"/><path d="M64 10l1.100 2.600 2.800.2-2.100 1.800.7 2.700-2.500-1.500-2.500 1.500.7-2.700-2.100-1.800 2.800-.2z" fill="#fbfaf5"/>' }
 };
 const BOB = {
   clasico: { n: 'Clásico', bg: '#d9899c', ball: '#3f4568', hl: '#8088b0' },
@@ -1365,7 +1375,9 @@ const BOB = {
   pirata: { n: 'Pirata', bg: '#8fc4d6', ball: '#3f4568', hl: '#8088b0', over: '<path d="M13 33a28 28 0 0154 0q-27-9-54 0z" fill="#c62839"/><path d="M65 30l11-5-3 9 5 6-12-4z" fill="#a81d2d"/><g fill="#fff"><circle cx="28" cy="25" r="2.500"/><circle cx="40" cy="22" r="2.500"/><circle cx="52" cy="25" r="2.500"/></g><path d="M36 33l32 8" stroke="#14172e" stroke-width="3"/><circle cx="50" cy="43" r="9" fill="#14172e"/>' },
   diablo: { n: 'Diablo', bg: '#f2b04e', ball: '#b3241f', hl: '#f08a7d', over: '<path d="M18 27Q8 16 14 4q4 12 16 15zM62 27Q72 16 66 4q-4 12-16 15z" fill="#f7e6d0" stroke="#7d1420" stroke-width="2" stroke-linejoin="round"/>' },
   disco: { n: 'Disco', bg: '#2b1b52', ball: '#8b93c7', hl: '#fff', under: line('M12 36h56M11 47h58M15 58h50M28 19q-9 26 0 52M40 16v58M52 19q9 26 0 52', 1.6, '#d8dcff') + '<path d="M10 12l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#f5e663"/><path d="M69 60l1.500 4 4 1.500-4 1.500-1.500 4-1.500-4-4-1.500 4-1.500z" fill="#6ee7f0"/>' },
-  platino: { n: 'Platino', bg: '#8d9aac', ball: '#d3dce6', hl: '#ffffff', ink: '#14255c', over: crown('#e8eef5', '#c084fc') }
+  platino: { n: 'Platino', bg: '#8d9aac', ball: '#d3dce6', hl: '#ffffff', ink: '#14255c', over: crown('#e8eef5', '#c084fc') },
+  destino: { n: 'Señor del Fin', bg: '#173d20', ball: '#8d96a3', hl: '#e1e6ec', ink: '#14172e', under: '<g fill="#5b6470"><circle cx="20" cy="45" r="2"/><circle cx="60" cy="45" r="2"/><circle cx="26" cy="64" r="2"/><circle cx="54" cy="64" r="2"/></g>', over: '<path d="M7 56Q4 12 40 9q36 3 33 47l-7 1Q67 21 40 19 13 21 14 57z" fill="#2f7d3f" stroke="#123018" stroke-width="2" stroke-linejoin="round"/>' },
+  trueno: { n: 'Trueno', bg: '#2b3a67', ball: '#3f4568', hl: '#8088b0', over: '<path d="M64 3l-10 15h7l-7 14 16-18h-8l7-11z" fill="#f5e663" stroke="#14172e" stroke-width="1.500" stroke-linejoin="round"/><path d="M8 30q6-8 14-6-4 4-3 9-6-4-11-3z" fill="#e8eef5" stroke="#14172e" stroke-width="1.500"/>' }
 };
 // Alice es un azulejo; Bob, una bola de demolición.
 function face(who, mood, skin) {
@@ -1537,12 +1549,14 @@ function feats(winner, won) {
 }
 
 // ---------- skins ----------
-const FONDOS = { albero: 'Albero', patio: 'Patio', atardecer: 'Atardecer', medianoche: 'Medianoche', platino: 'Platino' };
+const FONDOS = { albero: 'Albero', patio: 'Patio', atardecer: 'Atardecer', medianoche: 'Medianoche', platino: 'Platino', doomsday: 'Doomsday' };
+// Pack especial: se desbloquea respondiendo «sí» a «¿Has visto la presentación?».
+const PROMO = ['Pack Doomsday', () => !!save.promo];
 const NEED = {
-  t: { mudejar: ['12 estrellas', () => stars() >= 12], frutas: ['Trofeo «Horas extra»', 'obra4'], pixel: ['Trofeo «Demolición controlada»', 'golpes'], neon: ['Trofeo «A ojo»', 'ciego'], platino: ['El platino', 'platino'] },
-  a: { flamenca: ['6 estrellas', () => stars() >= 6], gafas: ['Trofeo «Relámpago»', 'rayo'], obra: ['Trofeo «El zócalo infinito»', 'obra8'], reina: ['Trofeo «Maestría»', 'estrellas'], platino: ['El platino', 'platino'] },
-  b: { sandia: ['Trofeo «Tenaza»', 'doble'], pirata: ['Trofeo «Cuatro golpes»', 'cuatro'], diablo: ['Trofeo «Sin trampas»', 'sindoble'], disco: ['Trofeo «Sin respirar»', 'seguidos'], platino: ['El platino', 'platino'] },
-  f: { patio: ['5 trofeos', () => troCount() >= 5], atardecer: ['10 trofeos', () => troCount() >= 10], medianoche: ['18 trofeos', () => troCount() >= 18], platino: ['El platino', 'platino'] }
+  t: { mudejar: ['12 estrellas', () => stars() >= 12], frutas: ['Trofeo «Horas extra»', 'obra4'], pixel: ['Trofeo «Demolición controlada»', 'golpes'], neon: ['Trofeo «A ojo»', 'ciego'], platino: ['El platino', 'platino'], doomsday: PROMO },
+  a: { flamenca: ['6 estrellas', () => stars() >= 6], gafas: ['Trofeo «Relámpago»', 'rayo'], obra: ['Trofeo «El zócalo infinito»', 'obra8'], reina: ['Trofeo «Maestría»', 'estrellas'], platino: ['El platino', 'platino'], armadura: PROMO, capitana: PROMO },
+  b: { sandia: ['Trofeo «Tenaza»', 'doble'], pirata: ['Trofeo «Cuatro golpes»', 'cuatro'], diablo: ['Trofeo «Sin trampas»', 'sindoble'], disco: ['Trofeo «Sin respirar»', 'seguidos'], platino: ['El platino', 'platino'], destino: PROMO, trueno: PROMO },
+  f: { patio: ['5 trofeos', () => troCount() >= 5], atardecer: ['10 trofeos', () => troCount() >= 10], medianoche: ['18 trofeos', () => troCount() >= 18], platino: ['El platino', 'platino'], doomsday: PROMO }
 };
 const CAT = { t: ['Azulejos', SETS], a: ['Alice', ALICE], b: ['Bob', BOB], f: ['Fondo', FONDOS] };
 const isOpen = (c, id) => { const q = NEED[c][id]; return !q || (typeof q[1] === 'string' ? !!save.tro[q[1]] : q[1]()); };
@@ -1555,8 +1569,24 @@ function unlocked() {
   if (n) store();
 }
 function wear() { for (const c in CAT) if (!CAT[c][1][save.skin[c]] || !isOpen(c, save.skin[c])) save.skin[c] = Object.keys(CAT[c][1])[0]; document.body.dataset.zt = save.skin.f; $('#z-cast').innerHTML = face('A', 'ok') + face('B', 'win'); }
+function askPromo() {
+  const O = $('#z-over'), B = $('#z-o-b');
+  $('#z-o-t').textContent = '¿Has visto la presentación?'; $('#z-o-p').textContent = 'Si estuviste, el pack Avengers: Doomsday es tuyo.';
+  $('#z-o-s').hidden = true; $('#z-o-g').hidden = true; B.innerHTML = '';
+  [['Sí', () => { save.promo = 1; store(); unlocked(); toast(); SND.place(4); }], ['No', () => {}]].forEach(([t, f], i) => {
+    const b = el('button', 'z-btn' + (i ? ' alt' : ''), t); b.type = 'button'; b.addEventListener('click', () => { O.hidden = true; f(); drawSkins(); }); B.appendChild(b);
+  });
+  O.hidden = false; B.firstElementChild.focus({ preventScroll: true });
+}
 function drawSkins() {
   const host = $('#z-skins'); host.innerHTML = '';
+  const pr = el('div', 'z-field z-promo'); pr.appendChild(el('h3', null, 'Pack Avengers: Doomsday'));
+  if (save.promo) pr.appendChild(el('p', 'z-note', 'Desbloqueado. ¡Gracias por venir a la presentación!'));
+  else {
+    pr.appendChild(el('p', 'z-note', 'Seis skins especiales: azulejos, fondo, dos looks para Alice y dos para Bob.'));
+    const pb = el('button', 'z-btn', 'Desbloquear'); pb.type = 'button'; pb.addEventListener('click', askPromo); pr.appendChild(pb);
+  }
+  host.appendChild(pr);
   for (const c in CAT) {
     const box = el('div', 'z-field'); box.appendChild(el('h3', null, CAT[c][0])); const grid = el('div', 'z-sk'); box.appendChild(grid);
     for (const id in CAT[c][1]) {
